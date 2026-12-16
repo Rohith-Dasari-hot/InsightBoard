@@ -1,5 +1,6 @@
 # InsightBoard
 Live link:https://insight-board-bd2w.vercel.app/login
+
 A frontend-only business analytics dashboard (Phase 1). React + Vite + React Router + Tailwind CSS + Recharts + Lucide.
 All data is mock data kept in your browser's localStorage. There is no backend.
 
